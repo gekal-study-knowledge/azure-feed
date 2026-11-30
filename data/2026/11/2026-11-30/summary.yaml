@@ -1,0 +1,10 @@
+"date": "2026-11-30"
+"generated_at": "2026-11-30 22:01:14 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は Microsoft Security Blog の 1 本のみでした。マシンの速度で攻撃してくる ARTEX に対し、Microsoft Perception が 1 本の脅威記事から露出状況のチェック、検出ルール、優先順位付けした修正策を導き出す流れを紹介しています。
+"topics":
+  - "セキュリティ: Microsoft Perception で ARTEX の脅威記事を露出チェック・検出・優先順位付きの修正に落とし込む"
