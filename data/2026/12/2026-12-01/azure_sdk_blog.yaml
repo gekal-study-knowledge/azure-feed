@@ -1,0 +1,9 @@
+"entries":
+  "82c4c150d4bcb2f1aa470add0153dea8":
+    "id": "82c4c150d4bcb2f1aa470add0153dea8"
+    "title": "Everything released in November 2026 for Azure Developer CLI"
+    "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/"
+    "published": "2026-12-01 09:44:52"
+    "fetched": "2026-12-01 21:35:16"
+    "summary": "<p>The November recap for the Azure Developer CLI (`azd`) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. `azd update` adds support for machine-wide Windows installations, and fixes improve command output, workflow directories, and cancellation.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/\">Everything released in November 2026 for Azure Developer CLI</a> appeared first on <a href=\"https://devblogs.microsoft.com/azure-sdk\">Azure SDK Blog</a>.</p>"
+"last_updated": "2026-12-01 21:35:16 JST"
