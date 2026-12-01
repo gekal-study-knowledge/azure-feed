@@ -1,10 +1,14 @@
 "date": "2026-11-30"
-"generated_at": "2026-11-30 22:01:14 JST"
+"generated_at": "2026-12-01 22:02:00 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 6
 "sources":
+  - "azure_architecture_blog"
   - "microsoft_security_blog"
 "overview": |
-  この日は Microsoft Security Blog の 1 本のみでした。マシンの速度で攻撃してくる ARTEX に対し、Microsoft Perception が 1 本の脅威記事から露出状況のチェック、検出ルール、優先順位付けした修正策を導き出す流れを紹介しています。
+  この日は 2 ソースから 6 本 (Azure Architecture Blog 5 本、Microsoft Security Blog 1 本) で、業務に AI エージェントを組み込むためのアーキテクチャパターンが中心でした。Azure Architecture Blog では、モデルの廃止や乗り換えでエージェントを差し替えても、承認ルール、権限、テストセット、判断履歴を残せるように設計する考え方 (Swap the agent, keep the decision)、防衛関連企業の入札コンプライアンス確認をエージェントで支援する Azure 上のデモ実装 (架空のデータによる検証)、商取引の信頼境界ではエージェント同士が情報を交換し人が交渉するというパターン、ソルベンシー II を背景に再保険の引受担当者が判断の主導権を保つためのドメイン特化エージェントの設計パターン、ハードウェアの到着前に Azure Arc Jumpstart LocalBox で入れ子の Azure Local 環境を組み、ファイアウォール・プライベート DNS・ID ポリシーを含むプライベートエッジ IoT とローカル AI を検証する手順が紹介されました。Microsoft Security Blog は、マシンの速度で攻撃してくる ARTEX に対し、Microsoft Perception が 1 本の脅威記事から露出状況のチェック、検出ルール、優先順位付けした修正策を導き出す流れを紹介しています。
 "topics":
+  - "エージェント設計: エージェントを差し替えても承認ルール・テスト・判断履歴を引き継ぐ設計 (Swap the agent, keep the decision)"
+  - "業界別エージェント: 防衛関連の入札コンプライアンス支援 (架空データのデモ)、商取引の信頼境界でのエージェント間交換と人による交渉、再保険の引受担当者が主導権を保つドメイン特化エージェント"
+  - "エッジ: Azure Arc Jumpstart LocalBox による入れ子の Azure Local でプライベートエッジ IoT とローカル AI をハードウェア到着前に検証"
   - "セキュリティ: Microsoft Perception で ARTEX の脅威記事を露出チェック・検出・優先順位付きの修正に落とし込む"
