@@ -1,15 +1,19 @@
 "date": "2026-12-01"
-"generated_at": "2026-12-01 22:02:00 JST"
+"generated_at": "2026-12-02 22:02:04 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 7
+"article_count": 12
 "sources":
+  - "azure_architecture_blog"
   - "azure_networking_blog"
   - "azure_sdk_blog"
   - "azure_updates"
 "overview": |
-  この日は 3 ソースから 7 本で、ストレージとデータベースのアップデートが中心でした。Azure Updates では、Azure Storage の IPv6 対応がすべてのパブリックリージョンでパブリックプレビューとなり、ストレージアカウントに専用の IPv6 エンドポイントを公開して変換ゲートウェイやプロキシなしで接続できるようになりました。Azure File Sync は Australia Central、Australia Central 2、Austria East、Chile Central、Denmark East、Mexico Central の 6 リージョンに拡大しています。Azure Database for MySQL では、8.0 から 8.4 へのメジャーバージョンアップグレードで、削除・変更されたサーバーパラメーターや mysql_native_password 認証など 8.4 で非対応となる要素をアップグレード開始前に検出する検証機能が一般提供になりました。Azure SQL Database Hyperscale は最大 4 つの geo レプリカに対応して一般提供となり、Azure Database for PostgreSQL では保持期間中のポイントインタイムリストア用バックアップの削除・変更を防ぐ PITR Immutability がパブリックプレビューになりました。Azure Networking Blog は、AKS のマルチ NIC ノードプールのパブリックプレビューを使い、WEKA Data Platform を DPDK で動かした結果を紹介しています。10 ノードの Lsv4 クラスターで単一 NIC の UDP 比最大 5.5 倍、シーケンシャル読み取り 16.3 GiB/s、書き込み 12.9 GiB/s、ランダム読み取り最大 145 万 IOPS を達成し、ネイティブ VM との差は約 5% 以内でした。Azure SDK Blog の Azure Developer CLI (azd) 11 月のまとめでは、Microsoft Foundry 拡張機能の一般提供、Azure Logic Apps Standard 拡張機能 (プレビュー)、拡張機能作成者向けのインフラレイヤーとデプロイフックメッセージ、azd update の Windows マシン全体インストール対応が挙げられています。
+  この日は 4 ソースから 12 本 (Azure Updates 5 本、Azure Architecture Blog 5 本、Azure Networking Blog 1 本、Azure SDK Blog 1 本) で、ストレージとデータベースのアップデートと、エージェントを統制下で使うためのアーキテクチャが中心でした。Azure Updates では、Azure Storage の IPv6 対応がすべてのパブリックリージョンでパブリックプレビューとなり、ストレージアカウントに専用の IPv6 エンドポイントを公開して変換ゲートウェイやプロキシなしで接続できるようになりました。Azure File Sync は Australia Central、Australia Central 2、Austria East、Chile Central、Denmark East、Mexico Central の 6 リージョンに拡大しています。Azure Database for MySQL では、8.0 から 8.4 へのメジャーバージョンアップグレードで、削除・変更されたサーバーパラメーターや mysql_native_password 認証など 8.4 で非対応となる要素をアップグレード開始前に検出する検証機能が一般提供になりました。Azure SQL Database Hyperscale は最大 4 つの geo レプリカに対応して一般提供となり、Azure Database for PostgreSQL では保持期間中のポイントインタイムリストア用バックアップの削除・変更を防ぐ PITR Immutability がパブリックプレビューになりました。Azure Architecture Blog は、規制下の Azure 環境で Azure Policy のルールで済む部分と、例外の判断や監査向けの説明文の作成などエージェントに任せる部分を分けるコンプライアンス統制の実例、サプライヤーの依頼から承認済みキャンペーンまでを、AI が準備し責任者が承認する統制付きマルチエージェント構成、Microsoft Graph の変更通知・Azure Event Hubs・Azure Container Apps で約 7 つの共有メールボックスに届く約 30,000 通のメールを処理するイベント駆動パイプライン、規制当局の境界内で貿易金融の審査をエージェント化する設計 (自律性はプロンプトではなく権限として与える)、AI エージェントを開発者の権限の延長ではなく境界を持つ非人間のアクターとして扱い、短命な OIDC 資格情報を推奨する GitHub ガバナンスのリファレンスアーキテクチャとワークショップを紹介しています。Azure Networking Blog は、AKS のマルチ NIC ノードプールのパブリックプレビューを使い、WEKA Data Platform を DPDK で動かした結果を紹介しています。10 ノードの Lsv4 クラスターで単一 NIC の UDP 比最大 5.5 倍、シーケンシャル読み取り 16.3 GiB/s、書き込み 12.9 GiB/s、ランダム読み取り最大 145 万 IOPS を達成し、ネイティブ VM との差は約 5% 以内でした。Azure SDK Blog の Azure Developer CLI (azd) 11 月のまとめでは、Microsoft Foundry 拡張機能の一般提供、Azure Logic Apps Standard 拡張機能 (プレビュー)、拡張機能作成者向けのインフラレイヤーとデプロイフックメッセージ、azd update の Windows マシン全体インストール対応が挙げられています。
 "topics":
   - "ストレージ: Azure Storage の IPv6 対応 (全パブリックリージョンでパブリックプレビュー)、Azure File Sync が Australia Central / Central 2・Austria East・Chile Central・Denmark East・Mexico Central に拡大"
   - "データベース: MySQL 8.0→8.4 メジャーアップグレードの事前検証 GA、SQL Database Hyperscale の geo レプリカ最大 4 つ GA、PostgreSQL の PITR Immutability (パブリックプレビュー)"
+  - "エージェント統制: Azure Policy とエージェントを分担するコンプライアンス統制、統制付きマルチエージェントのキャンペーン承認、貿易金融審査での権限としての自律性"
+  - "GitHub ガバナンス: エージェントを境界付きの非人間アクターとして扱い、短命な OIDC 資格情報を使うリファレンスアーキテクチャとワークショップ"
+  - "イベント駆動: Microsoft Graph 変更通知・Event Hubs・Container Apps で約 30,000 通のメールを処理するパイプライン"
   - "AKS: マルチ NIC ノードプール (パブリックプレビュー) で WEKA を DPDK 動作、単一 NIC 比最大 5.5 倍・読み取り 16.3 GiB/s・145 万 IOPS"
   - "開発ツール: azd 11 月のまとめ (Microsoft Foundry 拡張機能 GA、Logic Apps Standard 拡張機能プレビュー、azd update の Windows マシン全体インストール対応)"
