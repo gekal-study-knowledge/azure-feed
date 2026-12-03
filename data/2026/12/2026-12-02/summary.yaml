@@ -1,15 +1,17 @@
 "date": "2026-12-02"
-"generated_at": "2026-12-02 22:02:04 JST"
+"generated_at": "2026-12-04 06:01:25 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 4
+"article_count": 5
 "sources":
+  - "apps_on_azure_blog"
   - "azure_sdk_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 3 ソースから 4 本 (Microsoft Security Blog 2 本、Azure Updates 1 本、Azure SDK Blog 1 本) と少なめでした。Azure Updates では、Azure Database for MySQL フレキシブルサーバーが新しい India South Central リージョンで一般提供となり、インド国内でデータ所在地の選択肢が増えました。Azure SDK Blog の 2026 年 11 月リリースまとめでは、AKS の ID バインディング、ワークロード ID の改善、AI Projects の音声とホスト型エージェントの機能が取り上げられています。Microsoft Security Blog は、AI 支援のフレームワークを使って Linux サーバーへの侵入を加速させる攻撃者の手口と、検出・封じ込め・緩和の方法を解説したほか、Microsoft が Gartner の初の Integrated Security Operations Center Systems の Magic Quadrant でリーダーに選ばれたことを伝えています。
+  この日は 4 ソースから 5 本 (Microsoft Security Blog 2 本、Azure Updates 1 本、Azure SDK Blog 1 本、Apps on Azure Blog 1 本) と少なめでした。Azure Updates では、Azure Database for MySQL フレキシブルサーバーが新しい India South Central リージョンで一般提供となり、インド国内でデータ所在地の選択肢が増えました。Azure SDK Blog の 2026 年 11 月リリースまとめでは、AKS の ID バインディング、ワークロード ID の改善、AI Projects の音声とホスト型エージェントの機能が取り上げられています。Apps on Azure Blog は、Azure App Service for Linux でこの半年に出した開発者体験の改善をまとめ、内部の仕組みを知らなくてもアプリを動かし、挙動を把握し、健全に保てることを目標に「プラットフォームが推測できることは推測する」などの 5 つの原則で設計したと振り返っています。Microsoft Security Blog は、AI 支援のフレームワークを使って Linux サーバーへの侵入を加速させる攻撃者の手口と、検出・封じ込め・緩和の方法を解説したほか、Microsoft が Gartner の初の Integrated Security Operations Center Systems の Magic Quadrant でリーダーに選ばれたことを伝えています。
 "topics":
   - "データベース: Azure Database for MySQL フレキシブルサーバーが India South Central で GA"
   - "SDK: Azure SDK 2026 年 11 月リリース (AKS の ID バインディング、ワークロード ID の改善、AI Projects の音声・ホスト型エージェント)"
+  - "App Service: Azure App Service for Linux の半年分の開発者体験の改善まとめ (5 つの設計原則)"
   - "脅威情報: AI 支援フレームワークで Linux システムを狙う攻撃と検出・封じ込め・緩和策"
   - "評価: Gartner 初の Integrated Security Operations Center Systems の Magic Quadrant で Microsoft がリーダー"
