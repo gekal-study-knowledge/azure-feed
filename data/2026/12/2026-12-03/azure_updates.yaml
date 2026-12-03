@@ -1,0 +1,9 @@
+"entries":
+  "f7b679f3ed8ab0d18d5a6b4cbe9ee8c7":
+    "id": "f7b679f3ed8ab0d18d5a6b4cbe9ee8c7"
+    "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance"
+    "link": "https://azure.microsoft.com/updates?id=582395"
+    "published": "2026-12-03 02:19:07"
+    "fetched": "2026-12-03 22:58:26"
+    "summary": "Shared capacity\nfor Azure Virtual Network routing appliance is now available in public\npreview, enabling customers to share provisioned network bandwidth across\nmultiple routing appliances within the same Azure region. Instead of reserving\ndedicated bandw"
+"last_updated": "2026-12-03 22:58:26 JST"

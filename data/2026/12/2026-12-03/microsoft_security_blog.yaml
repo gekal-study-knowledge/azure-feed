@@ -1,0 +1,9 @@
+"entries":
+  "adc2ad4eaff06ae2d42e0383196683df":
+    "id": "adc2ad4eaff06ae2d42e0383196683df"
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+    "published": "2026-12-03 11:34:26"
+    "fetched": "2026-12-03 22:58:27"
+    "summary": "<p>Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/\">Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+"last_updated": "2026-12-03 22:58:27 JST"
