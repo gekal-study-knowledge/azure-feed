@@ -1,12 +1,14 @@
 "date": "2026-12-03"
-"generated_at": "2026-12-04 06:01:25 JST"
+"generated_at": "2026-12-05 06:00:53 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 2
+"article_count": 3
 "sources":
+  - "azure_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 2 ソースから 2 本と少なめでした。Azure Updates では、Azure Virtual Network ルーティング アプライアンスの共有容量がパブリック プレビューとなり、専用の帯域を個別に予約する代わりに、同じリージョン内の複数のルーティング アプライアンスでプロビジョニング済みのネットワーク帯域を共有できるようになりました。Microsoft Security Blog は、改ざんされた Q-Dir と DesktopOK (SoftwareOK 製) のインストーラーが Python ベースのバックドアを展開し、Windows デバイスへの永続的なリモート アクセスを可能にしていた攻撃チェーンを調査し、Python 製 RAT とネイティブのバックドアの仕組みを解説しています。
+  この日は 3 ソースから 3 本と少なめでした。Azure Blog は Microsoft Ignite 2026 に合わせて、接続が限られる環境でも重要な業務を継続できるよう、ソブリン データセンターから工場の現場まで、顧客の条件に合わせて Azure のクラウドと AI を使えるようにする取り組みを紹介しています。Azure Updates では、Azure Virtual Network ルーティング アプライアンスの共有容量がパブリック プレビューとなり、専用の帯域を個別に予約する代わりに、同じリージョン内の複数のルーティング アプライアンスでプロビジョニング済みのネットワーク帯域を共有できるようになりました。Microsoft Security Blog は、改ざんされた Q-Dir と DesktopOK (SoftwareOK 製) のインストーラーが Python ベースのバックドアを展開し、Windows デバイスへの永続的なリモート アクセスを可能にしていた攻撃チェーンを調査し、Python 製 RAT とネイティブのバックドアの仕組みを解説しています。
 "topics":
+  - "Ignite 2026: ソブリン データセンターから工場の現場まで、接続が限られる環境でも使える Azure のクラウドと AI"
   - "ネットワーク: Azure Virtual Network ルーティング アプライアンスの共有容量がパブリック プレビュー (同一リージョン内で帯域を共有)"
   - "脅威情報: 改ざんされた Q-Dir・DesktopOK インストーラーによる SoftwareOK 攻撃チェーン (Python RAT とネイティブ バックドア)"
