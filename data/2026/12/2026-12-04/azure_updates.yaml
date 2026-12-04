@@ -1,0 +1,16 @@
+"entries":
+  "9a0d9acc05d3b5afb227096667afa53a":
+    "id": "9a0d9acc05d3b5afb227096667afa53a"
+    "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway"
+    "link": "https://azure.microsoft.com/updates?id=582734"
+    "published": "2026-12-04 04:21:32"
+    "fetched": "2026-12-04 17:27:20"
+    "summary": "Azure Application Gateway now\nlets you disable gateway-identifying information in the Server HTTP response\nheader and default error pages. This capability gives customers\ngreater control over the infrastructure details exposed to clients, helping\nalign Ap"
+  "ce63caf6e62e8c9cfac1f30d58306c32":
+    "id": "ce63caf6e62e8c9cfac1f30d58306c32"
+    "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline"
+    "link": "https://azure.microsoft.com/updates?id=582683"
+    "published": "2026-12-04 02:00:34"
+    "fetched": "2026-12-04 17:27:20"
+    "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and"
+"last_updated": "2026-12-04 17:27:20 JST"
