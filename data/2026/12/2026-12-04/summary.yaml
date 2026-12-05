@@ -1,13 +1,15 @@
 "date": "2026-12-04"
-"generated_at": "2026-12-04 22:02:09 JST"
+"generated_at": "2026-12-05 22:01:18 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 3
+"article_count": 4
 "sources":
+  - "azure_networking_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 2 ソースから 3 本 (Azure Updates 2 本、Microsoft Security Blog 1 本) でした。Azure Monitor pipeline で、OpenTelemetry (OTel) データを大規模にマネージドで収集する機能がパブリックプレビューになり、計装の共通標準である OpenTelemetry のテレメトリを、これまでのように自前で収集基盤を運用せずに大規模に集められるようになります。Azure Application Gateway では、Server HTTP レスポンスヘッダーと既定のエラーページからゲートウェイを特定できる情報を出さないように設定できる機能が一般提供となり、クライアントに露出するインフラの詳細を制御できます。Microsoft Security Blog は、セキュリティ・エンドポイント・ID の各チームにとっての実務上の影響に焦点を当てた月例まとめ「What's new in Microsoft Security: December 2026」を掲載しました。
+  この日は 3 ソースから 4 本 (Azure Updates 2 本、Azure Networking Blog 1 本、Microsoft Security Blog 1 本) でした。Azure Monitor pipeline で、OpenTelemetry (OTel) データを大規模にマネージドで収集する機能がパブリックプレビューになり、計装の共通標準である OpenTelemetry のテレメトリを、これまでのように自前で収集基盤を運用せずに大規模に集められるようになります。Azure Application Gateway では、Server HTTP レスポンスヘッダーと既定のエラーページからゲートウェイを特定できる情報を出さないように設定できる機能が一般提供となり、クライアントに露出するインフラの詳細を制御できます。Microsoft Security Blog は、セキュリティ・エンドポイント・ID の各チームにとっての実務上の影響に焦点を当てた月例まとめ「What's new in Microsoft Security: December 2026」を掲載しました。 Azure Networking Blog では、IPv4 アドレス空間が重複する VNet 同士を接続する IPv6 のみの VNet ピアリングの手順を解説しました。通常のピアリングはアドレス空間の重複を許しませんが、デュアルスタックで IPv6 範囲が一意な VNet であれば、IPv6 のアドレス空間だけを交換してピアリングでき、IPv4 は重複検証の対象外になります。リージョン間での IPv4 範囲の使い回し、合併・買収で独立に作られた環境の接続、IPv4 の依存関係を先に設計し直さずに段階的に IPv6 へ移行する、といった用途を挙げています。
 "topics":
   - "Azure Monitor: Azure Monitor pipeline による大規模な OpenTelemetry データのマネージド収集 (パブリックプレビュー)"
   - "Application Gateway: Server ヘッダーと既定エラーページのサーバー情報露出を無効化できる設定が GA"
   - "Microsoft Security: 2026 年 12 月の新機能まとめ (In the Loop)"
+  - "Virtual Network: IPv4 が重複するデュアルスタック VNet を IPv6 のみの VNet ピアリングで接続する手順ガイド (IP 再採番なし、M&A・段階的 IPv6 移行)"
