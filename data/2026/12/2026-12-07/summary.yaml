@@ -1,0 +1,13 @@
+"date": "2026-12-07"
+"generated_at": "2026-12-08 22:02:21 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 3
+"sources":
+  - "apps_on_azure_blog"
+  - "azure_infrastructure_blog"
+"overview": |
+  この日は 2 ソースから 3 本 (Azure Infrastructure Blog 2 本、Apps on Azure Blog 1 本) で、AI エージェントによる運用がテーマの記事が中心でした。Azure SRE Agent が Microsoft Teams でネイティブに動作するようになり、独自の名前とアバターを持つエージェントとして、インシデントの議論や新任エンジニアの質問が行われる Teams のチャットに参加できます。記事では Teams での見え方と設定手順を紹介しています。Azure Infrastructure Blog では、VM のサイズ変更やネットワークセキュリティの変更など、会話型 AI とはリスク特性が異なるインフラ運用に AI エージェントを導入する際に、決定的な振る舞いを持たせる設計を解説しました。もう 1 本は、3,000 人の従業員と委託先にあらゆるデバイスから社内アプリへの安全なアクセスを提供し、オンプレミスの VDI を廃止するという典型的なシナリオをもとに、Azure Virtual Desktop の導入の成否を分ける設計判断を整理した記事です。
+"topics":
+  - "Azure SRE Agent: Microsoft Teams にネイティブ対応 (独自の名前・アバターでチャット参加)"
+  - "AI エージェント運用: Azure インフラ運用向けの決定的な AI エージェントの設計"
+  - "Azure Virtual Desktop: 3,000 ユーザー規模の導入で成否を分ける設計判断"
