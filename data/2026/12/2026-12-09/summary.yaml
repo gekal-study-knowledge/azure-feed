@@ -1,0 +1,12 @@
+"date": "2026-12-09"
+"generated_at": "2026-12-09 22:01:50 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 2
+"sources":
+  - "azure_updates"
+  - "microsoft_security_blog"
+"overview": |
+  この日は 2 ソースから 2 本 (Azure Updates 1 本、Microsoft Security Blog 1 本) でした。Microsoft Azure の新しいクラウドリージョン Taiwan North が台湾で開設され (一般提供)、台湾の顧客向けにデータの国内保管と低遅延を備えたローカルでセキュアなクラウド基盤を提供し、デジタルトランスフォーメーションと AI のイノベーションを後押しするとしています。Microsoft Security Blog では、Microsoft Threat Intelligence が暗号資産の利用者を狙う ClickFix キャンペーンを確認したと報告しました。このキャンペーンは悪意のあるブラウザー拡張機能を送り込み、正規の AI コーディングエージェントを悪用してデータを盗み出すものです。
+"topics":
+  - "リージョン (GA): 台湾に新リージョン Taiwan North を開設 (データの国内保管、低遅延)"
+  - "脅威インテリジェンス: 暗号資産の利用者を狙う ClickFix キャンペーン、悪意あるブラウザー拡張機能と正規の AI コーディングエージェントの悪用でデータを窃取"
