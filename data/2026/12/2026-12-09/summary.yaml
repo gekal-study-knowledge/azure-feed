@@ -1,12 +1,15 @@
 "date": "2026-12-09"
-"generated_at": "2026-12-09 22:01:50 JST"
+"generated_at": "2026-12-10 06:00:43 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 2
+"article_count": 4
 "sources":
+  - "apps_on_azure_blog"
+  - "azure_architecture_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 2 ソースから 2 本 (Azure Updates 1 本、Microsoft Security Blog 1 本) でした。Microsoft Azure の新しいクラウドリージョン Taiwan North が台湾で開設され (一般提供)、台湾の顧客向けにデータの国内保管と低遅延を備えたローカルでセキュアなクラウド基盤を提供し、デジタルトランスフォーメーションと AI のイノベーションを後押しするとしています。Microsoft Security Blog では、Microsoft Threat Intelligence が暗号資産の利用者を狙う ClickFix キャンペーンを確認したと報告しました。このキャンペーンは悪意のあるブラウザー拡張機能を送り込み、正規の AI コーディングエージェントを悪用してデータを盗み出すものです。
+  この日は 4 ソースから 4 本 (Azure Updates 1 本、Apps on Azure Blog 1 本、Azure Architecture Blog 1 本、Microsoft Security Blog 1 本) でした。Microsoft Azure の新しいクラウドリージョン Taiwan North が台湾で開設され (一般提供)、台湾の顧客向けにデータの国内保管と低遅延を備えたローカルでセキュアなクラウド基盤を提供し、デジタルトランスフォーメーションと AI のイノベーションを後押しするとしています。Microsoft Security Blog では、Microsoft Threat Intelligence が暗号資産の利用者を狙う ClickFix キャンペーンを確認したと報告しました。このキャンペーンは悪意のあるブラウザー拡張機能を送り込み、正規の AI コーディングエージェントを悪用してデータを盗み出すものです。Apps on Azure Blog では、ServiceNow と接続した Azure SRE Agent をインシデントの調査・根本原因の特定・緩和以外の運用作業にも広げる使い方が紹介されました。Azure Architecture Blog では、AI エージェントのパイロットは素早く作れても本番で大規模に運用するのが難しいという課題に対し、多数のエージェントや非技術メンバーが作るエージェントも含めて、自信を持って本番へ展開・拡大するための実践的なフレームワーク (Path to Production) が示されました。
 "topics":
   - "リージョン (GA): 台湾に新リージョン Taiwan North を開設 (データの国内保管、低遅延)"
   - "脅威インテリジェンス: 暗号資産の利用者を狙う ClickFix キャンペーン、悪意あるブラウザー拡張機能と正規の AI コーディングエージェントの悪用でデータを窃取"
+  - "AI エージェント: ServiceNow 連携の Azure SRE Agent をインシデント対応以外の運用作業に活用、エージェントを本番で大規模展開するための Path to Production フレームワーク"

@@ -1,17 +1,19 @@
 "date": "2026-12-08"
-"generated_at": "2026-12-09 22:01:50 JST"
+"generated_at": "2026-12-10 06:00:43 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 7
+"article_count": 8
 "sources":
   - "apps_on_azure_blog"
   - "azure_architecture_blog"
+  - "azure_infrastructure_blog"
   - "azure_updates"
 "overview": |
-  この日は 3 ソースから 7 本 (Azure Updates 3 本、Apps on Azure Blog 3 本、Azure Architecture Blog 1 本) でした。Azure App Service と Azure Functions で耐量子 TLS 鍵交換が一般提供となり、パブリック Azure で順次展開されています。互換性のある TLS 1.3 クライアントは、従来の X25519 と耐量子の ML-KEM-768 を組み合わせたハイブリッドの X25519MLKEM768 鍵交換を自動的にネゴシエートします。Azure HorizonDB は Terraform の Azure Provider でネイティブにサポートされ (一般提供)、宣言的な IaC でリソースをプロビジョニング・管理できるようになりました。Azure Databricks では、ワークスペースの Get support フォームから Databricks へのサポートケースを直接起票できる機能がパブリックプレビューとなりました (グローバル Azure のパブリックリージョンのみ)。また、Azure Functions ランタイム v3 はすでに廃止済みのため、マネージド Functions の API で v3 を使い続けている Azure Static Web Apps は、サービス中断を避けるために Functions v4 へ移行するよう案内されています。Apps on Azure Blog では、Azure SRE Agent が Azure だけでなくオンプレミスを含むハイブリッド環境にも対応できることが紹介されたほか、Azure Functions の Blob トリガーのトラブルシューティングとして、トリガーの内部動作を説明したうえで、新しい Blob で関数が起動しない、実行までの大きな遅延、同じ Blob の重複処理、処理されずに飛ばされる Blob、失敗を繰り返すポイズン Blob のループ、ホスティングプラン・ストレージアカウント・ネットワークの変更後にトリガーが止まるといった症状の診断方法が解説されました。Azure Architecture Blog では、前回の AI エージェントの ROI フレームワークに続き、パイロットで見込んだ価値を本番展開後に実際に実現するため、定着の促進、性能の維持、コスト管理、ビジネス成果の測定に取り組む実践的なフレームワークが示されました。
+  この日は 4 ソースから 8 本 (Azure Updates 3 本、Apps on Azure Blog 3 本、Azure Architecture Blog 1 本、Azure Infrastructure Blog 1 本) でした。Azure App Service と Azure Functions で耐量子 TLS 鍵交換が一般提供となり、パブリック Azure で順次展開されています。互換性のある TLS 1.3 クライアントは、従来の X25519 と耐量子の ML-KEM-768 を組み合わせたハイブリッドの X25519MLKEM768 鍵交換を自動的にネゴシエートします。Azure HorizonDB は Terraform の Azure Provider でネイティブにサポートされ (一般提供)、宣言的な IaC でリソースをプロビジョニング・管理できるようになりました。Azure Databricks では、ワークスペースの Get support フォームから Databricks へのサポートケースを直接起票できる機能がパブリックプレビューとなりました (グローバル Azure のパブリックリージョンのみ)。また、Azure Functions ランタイム v3 はすでに廃止済みのため、マネージド Functions の API で v3 を使い続けている Azure Static Web Apps は、サービス中断を避けるために Functions v4 へ移行するよう案内されています。Apps on Azure Blog では、Azure SRE Agent が Azure だけでなくオンプレミスを含むハイブリッド環境にも対応できることが紹介されたほか、Azure Functions の Blob トリガーのトラブルシューティングとして、トリガーの内部動作を説明したうえで、新しい Blob で関数が起動しない、実行までの大きな遅延、同じ Blob の重複処理、処理されずに飛ばされる Blob、失敗を繰り返すポイズン Blob のループ、ホスティングプラン・ストレージアカウント・ネットワークの変更後にトリガーが止まるといった症状の診断方法が解説されました。Azure Architecture Blog では、前回の AI エージェントの ROI フレームワークに続き、パイロットで見込んだ価値を本番展開後に実際に実現するため、定着の促進、性能の維持、コスト管理、ビジネス成果の測定に取り組む実践的なフレームワークが示されました。Azure Infrastructure Blog では、GitHub Spec Kit を使って仕様 (ブループリント) を先に合意してから AI で Azure の Terraform モジュールを設計する手順が、実例、実際のバグを見つけたチェック、モジュールを出す前のリリースゲートとともに紹介されました。
 "topics":
   - "セキュリティ (GA): App Service と Functions で耐量子 TLS 鍵交換 (X25519MLKEM768、TLS 1.3) を順次展開"
   - "Azure HorizonDB (GA): Terraform の Azure Provider でネイティブサポート"
   - "Azure Databricks (プレビュー): ワークスペースから Databricks のサポートケースを直接起票 (グローバル Azure のみ)"
   - "廃止対応: Azure Functions v3 は廃止済み。Static Web Apps のマネージド Functions を v4 へ移行するよう案内"
   - "Azure Functions: Blob トリガーのトラブルシューティング (起動しない、遅延、重複処理、取りこぼし、ポイズン Blob のループ、構成変更後の停止)"
+  - "IaC: GitHub Spec Kit で仕様から Azure の Terraform モジュールを設計し、テスト済みのモジュールとして出す手順とリリースゲート"
   - "AI エージェント: Azure SRE Agent がオンプレミスを含むハイブリッド環境に対応、本番展開後に ROI を価値として実現するための実践フレームワーク"
