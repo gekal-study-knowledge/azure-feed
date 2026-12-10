@@ -1,0 +1,10 @@
+"date": "2026-12-10"
+"generated_at": "2026-12-10 22:02:25 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "azure_updates"
+"overview": |
+  この日は Azure Updates の 1 本のみで、Azure Database for PostgreSQL Flexible Server の AI 拡張機能スタックが PostgreSQL 19 に対応したことがパブリックプレビューとして発表されました。対象は azure_ai、pg_diskann、Apache AGE、pgvector の 4 つの拡張機能で、これらを組み合わせることで PostgreSQL 19 上から AI モデルへの接続や埋め込みの生成・活用、ベクトル検索、グラフ処理を行えるようになります。
+"topics":
+  - "Azure Database for PostgreSQL: Flexible Server の AI 拡張機能スタック (azure_ai・pg_diskann・Apache AGE・pgvector) が PostgreSQL 19 に対応 (パブリックプレビュー)"
