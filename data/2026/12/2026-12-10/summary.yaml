@@ -1,10 +1,15 @@
 "date": "2026-12-10"
-"generated_at": "2026-12-10 22:02:25 JST"
+"generated_at": "2026-12-11 22:02:45 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 4
 "sources":
+  - "apps_on_azure_blog"
+  - "azure_blog"
   - "azure_updates"
 "overview": |
-  この日は Azure Updates の 1 本のみで、Azure Database for PostgreSQL Flexible Server の AI 拡張機能スタックが PostgreSQL 19 に対応したことがパブリックプレビューとして発表されました。対象は azure_ai、pg_diskann、Apache AGE、pgvector の 4 つの拡張機能で、これらを組み合わせることで PostgreSQL 19 上から AI モデルへの接続や埋め込みの生成・活用、ベクトル検索、グラフ処理を行えるようになります。
+  この日は 3 ソースから 4 本 (Apps on Azure Blog 2 本、Azure Blog 1 本、Azure Updates 1 本) で、データベースの AI 拡張、エージェントの耐障害性と運用、ストレージの新機能が取り上げられました。Azure Updates では、Azure Database for PostgreSQL Flexible Server の AI 拡張機能スタックが PostgreSQL 19 に対応したことがパブリックプレビューとして発表されました。対象は azure_ai、pg_diskann、Apache AGE、pgvector の 4 つの拡張機能で、これらを組み合わせることで PostgreSQL 19 上から AI モデルへの接続や埋め込みの生成・活用、ベクトル検索、グラフ処理を行えるようになります。Apps on Azure Blog では、Vercel AI SDK のエージェントを Azure Durable Task Scheduler につなぐ統合 ai-sdk-azure-durable-task (npm パッケージ、パブリックプレビュー) が発表されました。完了したモデルのステップと耐久化したツールの結果が記録され、ワーカーのクラッシュや再デプロイの後も互換ワーカーが確定済みの進捗から再開できるため、会話全体をやり直してトークン費用を払い直す必要がありません。durableTool と ToolPolicy / RetryPolicy で不安定なツールだけを個別に再試行でき、needsApproval で与信の発行などの前に人の承認をスレッドを占有せずに数時間から数日待てます。もう 1 本は、Azure SRE Agent がチームをまたいで動けるようになったことを紹介し、チームごとに自分のテレメトリー、コード、権限を持つ SRE Agent を置き、Agent to Agent で互いに問い合わせることで、深夜のインシデントで複数チームを順に呼び出すことなく根本原因と担当を突き止める使い方を示しています。Azure Blog では、Microsoft Ignite 2026 で発表した Azure Storage の新機能として、Azure Blob Storage の Turbo 階層、GPU 向けの Blob over RDMA、エージェント向けの耐久性のあるメモリー、Azure Elastic SAN Next Generation、Azure Files のスケール拡大がまとめて紹介されました。
 "topics":
   - "Azure Database for PostgreSQL: Flexible Server の AI 拡張機能スタック (azure_ai・pg_diskann・Apache AGE・pgvector) が PostgreSQL 19 に対応 (パブリックプレビュー)"
+  - "エージェント基盤: Vercel AI SDK と Azure Durable Task Scheduler の統合 (パブリックプレビュー)。クラッシュ後に確定済みの進捗から再開、ツール単位の再試行、承認待ち"
+  - "運用: Azure SRE Agent がチームごとのエージェント同士を Agent to Agent で連携させ、チームをまたぐインシデントの原因特定を支援"
+  - "ストレージ: Ignite 2026 の発表まとめ (Blob Storage Turbo 階層、Blob over RDMA、エージェントの耐久メモリー、Elastic SAN Next Generation、Azure Files のスケール)"

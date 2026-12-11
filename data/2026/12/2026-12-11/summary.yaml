@@ -1,0 +1,10 @@
+"date": "2026-12-11"
+"generated_at": "2026-12-11 22:02:45 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は Microsoft Security Blog の 1 本のみで、Microsoft Perception を運用に乗せるための 5 つのステップが解説されました。準備を整える、まず SOC から始める、プロアクティブな保護に広げる、最初の 1 週間で結果を検証する、効果を測定する、という順序で、最初のアラートから検証済みの成果までを導く手順を示しています。
+"topics":
+  - "セキュリティ運用: Microsoft Perception の運用を 5 ステップで解説 (準備、SOC から開始、プロアクティブな保護への拡大、最初の 1 週間の検証、効果測定)"
