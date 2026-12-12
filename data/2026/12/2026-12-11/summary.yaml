@@ -1,10 +1,12 @@
 "date": "2026-12-11"
-"generated_at": "2026-12-11 22:02:45 JST"
+"generated_at": "2026-12-13 06:00:45 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 2
 "sources":
+  - "azure_infrastructure_blog"
   - "microsoft_security_blog"
 "overview": |
-  この日は Microsoft Security Blog の 1 本のみで、Microsoft Perception を運用に乗せるための 5 つのステップが解説されました。準備を整える、まず SOC から始める、プロアクティブな保護に広げる、最初の 1 週間で結果を検証する、効果を測定する、という順序で、最初のアラートから検証済みの成果までを導く手順を示しています。
+  この日は 2 ソースから 2 本で、Microsoft Perception の運用手順と、AMD Instinct MI300X GPU 上で動くオープンモデルの Foundry 実行性能が取り上げられました。Microsoft Security Blog は、Microsoft Perception を運用に乗せるための 5 つのステップとして、準備を整える、まず SOC から始める、プロアクティブな保護に広げる、最初の 1 週間で結果を検証する、効果を測定する、という順序を示しています。Azure Infrastructure Blog は、オープンモデルを専用 GPU で適切に動かすにはソフトウェアカーネル、長いエージェントセッションに足りるメモリ、GPU 間でのモデル分割が必要だとしたうえで、Microsoft Foundry Managed Compute が AMD Instinct MI300X GPU 上でその作業をどこまで肩代わりするかを調べた Signal65 の新しいレポートを紹介しています。
 "topics":
   - "セキュリティ運用: Microsoft Perception の運用を 5 ステップで解説 (準備、SOC から開始、プロアクティブな保護への拡大、最初の 1 週間の検証、効果測定)"
+  - "AI インフラ: Microsoft Foundry Managed Compute で AMD Instinct MI300X GPU 上のオープンモデルを動かす際の性能と運用負荷を Signal65 のレポートで紹介"

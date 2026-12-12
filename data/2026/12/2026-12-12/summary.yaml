@@ -1,11 +1,14 @@
 "date": "2026-12-12"
-"generated_at": "2026-12-12 22:01:28 JST"
+"generated_at": "2026-12-13 06:00:45 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 2
+"article_count": 4
 "sources":
+  - "azure_architecture_blog"
   - "microsoft_security_blog"
 "overview": |
-  この日は Microsoft Security Blog の 2 本で、ASP.NET と IIS の重大な脆弱性の悪用と、ロシアの国家支援アクター Secret Blizzard の .NET 製マルウェアが取り上げられました。Microsoft は ASP.NET (.NET Framework) の CVE-2026-142748 と IIS の CVE-2026-105519 が実際に悪用されていることを追跡しており、攻撃の仕組みと、パッチ適用、調査、Microsoft Defender による検出の方法を解説しています。もう 1 本は、情報収集のために標的システムへの長期的なアクセスを狙う Secret Blizzard が使う .NET ベースの諜報フレームワーク ShadowWraith と FrostyMorph のリバースエンジニアリングで、モジュール型のアーキテクチャ、多層の通信、独自の難読化によって永続化し、分析と検出を難しくしている点を明らかにしています。
+  この日は 2 ソースから 4 本で、ASP.NET と IIS の重大な脆弱性の悪用、Secret Blizzard の .NET 製マルウェア、AI を悪用した攻撃フレームワーク ARTEX、マルチリージョンの Azure プラットフォーム設計が取り上げられました。Microsoft は ASP.NET (.NET Framework) の CVE-2026-142748 と IIS の CVE-2026-105519 が実際に悪用されていることを追跡しており、攻撃の仕組みと、パッチ適用、調査、Microsoft Defender による検出の方法を解説しています。ロシアの国家支援アクター Secret Blizzard については、長期的なアクセスと情報収集のために使う .NET ベースの諜報フレームワーク ShadowWraith と FrostyMorph をリバースエンジニアリングし、モジュール型のアーキテクチャ、多層の通信、独自の難読化を明らかにしています。さらに、国家支援アクターとサイバー犯罪者の双方が使うオープンソースの ARTEX を例に、AI エージェントが人の関与を抑えて計画・適応・実行するエージェント型攻撃フレームワーク (AOF) への備えを論じています。Azure Architecture Blog は、主リージョンと DR リージョンに固定したランディングゾーン設計は事業拡大、データ境界、サービスや AI の提供状況、レイテンシ要件の変化に対応しにくくなるとして、適応できるマルチリージョン構成の設計を解説しています。
 "topics":
   - "脆弱性: ASP.NET (.NET Framework) の CVE-2026-142748 と IIS の CVE-2026-105519 が悪用中、パッチ適用・調査・Defender による検出を解説"
   - "脅威インテリジェンス: Secret Blizzard の .NET 製諜報フレームワーク ShadowWraith と FrostyMorph を解析 (モジュール構成、多層通信、独自難読化)"
+  - "脅威インテリジェンス: AI を使うエージェント型攻撃フレームワーク (AOF) の ARTEX が国家支援アクターとサイバー犯罪者に悪用されており、パッチ適用を超えた防御を解説"
+  - "アーキテクチャ: 主リージョンと DR リージョンに固定しない、適応可能なマルチリージョン Azure プラットフォームの設計"
