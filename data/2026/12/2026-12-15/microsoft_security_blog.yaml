@@ -1,0 +1,9 @@
+"entries":
+  "356133ad8f8e729c0dfa444b3e0c1b30":
+    "id": "356133ad8f8e729c0dfa444b3e0c1b30"
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    "published": "2026-12-15 03:45:07"
+    "fetched": "2026-12-15 20:49:17"
+    "summary": "<p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/\">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+"last_updated": "2026-12-15 20:49:17 JST"
