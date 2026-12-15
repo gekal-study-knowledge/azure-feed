@@ -1,0 +1,12 @@
+"date": "2026-12-15"
+"generated_at": "2026-12-15 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 2
+"sources":
+  - "azure_updates"
+  - "microsoft_security_blog"
+"overview": |
+  この日は 2 ソースから 2 本。Azure Updates では、Azure Database for PostgreSQL の Premium SSD v2 でストレージの自動拡張 (autogrow) が一般提供となり、データ量の増加に合わせて手動のサイズ変更やワークロードの中断なしに容量を確保できるようになった (Premium SSD の自動拡張は容量を 2 倍ずつ増やす方式)。Microsoft Security Blog は、信頼された診断ソフトウェアのアップデーター経由で配布された認証情報窃取マルウェア「Stealer」によるソフトウェアサプライチェーン攻撃で数百の組織が影響を受けた事例を取り上げ、攻撃チェーン全体に AI エージェントによる運用の痕跡 (エージェント的な命名パターン) が見られたことと、Microsoft Defender による検出・封じ込め・復旧の方法を解説した。
+"topics":
+  - "データベース: Azure Database for PostgreSQL の Premium SSD v2 でストレージ自動拡張 (autogrow) が一般提供"
+  - "セキュリティ: エージェント型攻撃フレームワークを使ったソフトウェアサプライチェーン攻撃で数百組織に影響、診断ソフトのアップデーター経由で認証情報窃取マルウェア「Stealer」を配布、Microsoft Defender での検出・復旧方法"
