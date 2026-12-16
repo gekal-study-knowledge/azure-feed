@@ -1,14 +1,16 @@
 "date": "2026-12-15"
-"generated_at": "2026-12-16 22:02:27 JST"
+"generated_at": "2026-12-17 06:01:38 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 3
+"article_count": 4
 "sources":
+  - "apps_on_azure_blog"
   - "azure_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 3 ソースから 3 本。Azure Updates では、Azure Database for PostgreSQL の Premium SSD v2 でストレージの自動拡張 (autogrow) が一般提供となり、データ量の増加に合わせて手動のサイズ変更やワークロードの中断なしに容量を確保できるようになった (Premium SSD の自動拡張は容量を 2 倍ずつ増やす方式)。Microsoft Security Blog は、信頼された診断ソフトウェアのアップデーター経由で配布された認証情報窃取マルウェア「Stealer」によるソフトウェアサプライチェーン攻撃で数百の組織が影響を受けた事例を取り上げ、攻撃チェーン全体に AI エージェントによる運用の痕跡 (エージェント的な命名パターン) が見られたことと、Microsoft Defender による検出・封じ込め・復旧の方法を解説した。Azure Blog では、Ignite で発表された、組織が AI への投資を管理し AI の支出を価値につなげるためのスタック全体の機能を、インフラストラクチャの観点から紹介した。
+  この日は 4 ソースから 4 本。Azure Updates では、Azure Database for PostgreSQL の Premium SSD v2 でストレージの自動拡張 (autogrow) が一般提供となり、データ量の増加に合わせて手動のサイズ変更やワークロードの中断なしに容量を確保できるようになった (Premium SSD の自動拡張は容量を 2 倍ずつ増やす方式)。Microsoft Security Blog は、信頼された診断ソフトウェアのアップデーター経由で配布された認証情報窃取マルウェア「Stealer」によるソフトウェアサプライチェーン攻撃で数百の組織が影響を受けた事例を取り上げ、攻撃チェーン全体に AI エージェントによる運用の痕跡 (エージェント的な命名パターン) が見られたことと、Microsoft Defender による検出・封じ込め・復旧の方法を解説した。Azure Blog では、Ignite で発表された、組織が AI への投資を管理し AI の支出を価値につなげるためのスタック全体の機能を、インフラストラクチャの観点から紹介した。 Apps on Azure ブログでは、オンプレミスの Kubernetes や VM 上のアプリを AKS に移行する GitOps の手順書が公開され、着手前にアプリチームと合意すべき前提、Azure Container Registry・Azure Key Vault・永続ボリューム用ストレージ・GitHub ワークフロー用マネージド ID の基盤、Helm チャートと Flux のテナントリポジトリ (イメージ自動更新を含む)、Namespace・シークレット・RBAC・ネットワークポリシー・リソースクォータによるプラットフォームへのオンボーディング、DNS・Azure Front Door・Application Gateway・証明書を設定する順序の重要性、API ゲートウェイのオンボーディングとレート制限、GitHub Copilot も使ったよくある問題の解決方法を、AKS ベースラインアーキテクチャと Flux v2 による GitOps の公式ガイダンスを補う実践的な流れとしてまとめた。
 "topics":
   - "データベース: Azure Database for PostgreSQL の Premium SSD v2 でストレージ自動拡張 (autogrow) が一般提供"
   - "セキュリティ: エージェント型攻撃フレームワークを使ったソフトウェアサプライチェーン攻撃で数百組織に影響、診断ソフトのアップデーター経由で認証情報窃取マルウェア「Stealer」を配布、Microsoft Defender での検出・復旧方法"
   - "AI インフラ: Ignite で発表された AI 投資を管理するためのスタック全体の機能 (AI の支出から価値へ)"
+  - "コンテナ: オンプレミスから AKS へ移行する GitOps 手順書 (ACR / Key Vault / マネージド ID、Helm と Flux、オンボーディング、Front Door・Application Gateway・証明書の順序)"

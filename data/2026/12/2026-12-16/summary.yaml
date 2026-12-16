@@ -1,12 +1,16 @@
 "date": "2026-12-16"
-"generated_at": "2026-12-16 22:02:27 JST"
+"generated_at": "2026-12-17 06:01:38 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 2
+"article_count": 4
 "sources":
+  - "apps_on_azure_blog"
+  - "azure_networking_blog"
   - "azure_updates"
   - "microsoft_security_blog"
 "overview": |
-  この日は 2 ソースから 2 本。Azure Updates では、Azure SQL Database の geo レプリカの同期遅延を Azure portal で測定する機能が一般提供となり、Azure Monitor の replication_lag_seconds メトリクスでセカンダリがプライマリからどれだけ遅れているかを確認できるようになった。Microsoft Security Blog は、Microsoft が KuppingerCole の Leadership Compass AI-SPM (AI セキュリティ態勢管理) 2026 で Overall Leader に選ばれたことを伝え、エージェント、ID、機密データ、クラウド環境にまたがる AI のセキュリティリスク管理の取り組みを紹介した。
+  この日は 4 ソースから 4 本。Azure Updates では、Azure SQL Database の geo レプリカの同期遅延を Azure portal で測定する機能が一般提供となり、Azure Monitor の replication_lag_seconds メトリクスでセカンダリがプライマリからどれだけ遅れているかを確認できるようになった。Microsoft Security Blog は、Microsoft が KuppingerCole の Leadership Compass AI-SPM (AI セキュリティ態勢管理) 2026 で Overall Leader に選ばれたことを伝え、エージェント、ID、機密データ、クラウド環境にまたがる AI のセキュリティリスク管理の取り組みを紹介した。 Azure Networking ブログでは、2024 年に約束した 2026 年までに 15,000 km (約 9,300 マイル) の中空コアファイバー (HCF) を Azure のネットワークに敷設する目標を達成し、すでに複数の Azure リージョンの経路で顧客のトラフィックを運んでいると報告した。HCF はガラスではなく空気中を光が通るため遅延を約 3 分の 1 削減でき、同じ遅延で接続できるデータセンター間のファイバー経路距離が通常のシングルモードファイバーの約 120 km から約 180 km に延び、リージョン内でより広い範囲にデータセンターを配置できる。今後は最大規模の HCF 展開を進めて容量と接続性を拡大する。Apps on Azure ブログでは、ACR Artifact Cache の連載第 2 回として、キャッシュされていないイメージを ACR 経由で pull しても上流レジストリへの負荷が直接 pull より増えないようにする設計 (同時 pull を成果物ごとに 1 回の上流操作にまとめる、クライアントが要求していないプラットフォームの取得や重複取得を抑える) を解説した。
 "topics":
   - "データベース: Azure SQL Database の geo レプリカの同期遅延を portal で測定 (replication_lag_seconds メトリクス) が一般提供"
   - "セキュリティ: Microsoft が KuppingerCole Leadership Compass AI-SPM 2026 で Overall Leader に選出"
+  - "ネットワーク: 中空コアファイバー (HCF) 15,000 km の敷設目標を 2026 年に達成、遅延を約 3 分の 1 削減しデータセンター間距離を約 120 km から約 180 km に拡大"
+  - "コンテナ: ACR Artifact Cache で上流レジストリへの処理を最小化する仕組み (連載第 2 回)"
