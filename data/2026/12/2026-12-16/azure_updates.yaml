@@ -1,0 +1,9 @@
+"entries":
+  "d9a91c86f990df6067cd29f78d1c03f4":
+    "id": "d9a91c86f990df6067cd29f78d1c03f4"
+    "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal"
+    "link": "https://azure.microsoft.com/updates?id=583252"
+    "published": "2026-12-16 04:03:39"
+    "fetched": "2026-12-16 14:18:25"
+    "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn\nmore."
+"last_updated": "2026-12-16 14:18:25 JST"
