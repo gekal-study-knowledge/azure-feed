@@ -1,0 +1,12 @@
+"date": "2026-12-16"
+"generated_at": "2026-12-16 22:02:27 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 2
+"sources":
+  - "azure_updates"
+  - "microsoft_security_blog"
+"overview": |
+  この日は 2 ソースから 2 本。Azure Updates では、Azure SQL Database の geo レプリカの同期遅延を Azure portal で測定する機能が一般提供となり、Azure Monitor の replication_lag_seconds メトリクスでセカンダリがプライマリからどれだけ遅れているかを確認できるようになった。Microsoft Security Blog は、Microsoft が KuppingerCole の Leadership Compass AI-SPM (AI セキュリティ態勢管理) 2026 で Overall Leader に選ばれたことを伝え、エージェント、ID、機密データ、クラウド環境にまたがる AI のセキュリティリスク管理の取り組みを紹介した。
+"topics":
+  - "データベース: Azure SQL Database の geo レプリカの同期遅延を portal で測定 (replication_lag_seconds メトリクス) が一般提供"
+  - "セキュリティ: Microsoft が KuppingerCole Leadership Compass AI-SPM 2026 で Overall Leader に選出"
