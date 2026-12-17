@@ -1,0 +1,14 @@
+"date": "2026-12-18"
+"generated_at": "2026-12-18 06:03:46 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "azure_blog"
+  - "azure_updates"
+"overview": |
+  この日は 2 ソースから 4 本 (Azure Updates 3 本、Azure ブログ 1 本)。Azure Updates では、Azure Database for PostgreSQL のエラスティッククラスターで変更データキャプチャ (CDC) がパブリックプレビューとなり、分散 PostgreSQL テーブルの挿入・更新・削除をキャプチャしてストリーミングし、下流のシステムが差分を処理できるようになった。GitHub Copilot、Claude Code、Codex、Cursor 向けのエージェントスキルとして、.NET アプリケーションを System.Data.SqlClient から Microsoft.Data.SqlClient に移行したり、古い Microsoft.Data.SqlClient を最新版に上げたりする SqlClient の AI スキルが一般提供となり、ベースラインを作ってリリースノートの変更点を対応付ける。Azure ネットワークセキュリティ境界 (network security perimeter) では、サードパーティのリソース向けにサービスタグを受信アクセスルールとして使える機能が一般提供になった。Azure ブログは、次の AI の時代に規模を出すには専用設計のコンピューティング、ネットワーク、データセンター設計が欠かせないとして、Microsoft と NVIDIA が AI データセンターをどう設計しているかを紹介した (フィードには概要のみ)。
+"topics":
+  - "データベース: Azure Database for PostgreSQL エラスティッククラスターの CDC がパブリックプレビュー"
+  - "開発者ツール: System.Data.SqlClient から Microsoft.Data.SqlClient への移行・更新を行う AI スキル (GitHub Copilot・Claude Code・Codex・Cursor 向け) が一般提供"
+  - "ネットワーク: ネットワークセキュリティ境界でサードパーティリソース向けにサービスタグを受信ルールに使える機能が一般提供"
+  - "インフラ: Microsoft と NVIDIA による AI データセンターの設計"
