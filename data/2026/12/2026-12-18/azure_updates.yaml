@@ -1,0 +1,23 @@
+"entries":
+  "052db1c0ac07ca7ac11f4cb89bd86492":
+    "id": "052db1c0ac07ca7ac11f4cb89bd86492"
+    "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter"
+    "link": "https://azure.microsoft.com/updates?id=583641"
+    "published": "2026-12-18 04:46:21"
+    "fetched": "2026-12-18 05:56:43"
+    "summary": "Announcing the GA of 'Service Tags as inbound rules'\nsupport for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in\nAzure network security perimeter is now generally available. This capab"
+  "c09bd66735714793af43d15bdc51498f":
+    "id": "c09bd66735714793af43d15bdc51498f"
+    "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS"
+    "link": "https://azure.microsoft.com/updates?id=583435"
+    "published": "2026-12-18 03:17:28"
+    "fetched": "2026-12-18 05:56:43"
+    "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex,\nand Cursor migrates .NET applications from System.Data.SqlClient to\nMicrosoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions.\nIt builds a baseline, maps release-note changes to"
+  "dffeb10187218d3ce600d612d4b5d174":
+    "id": "dffeb10187218d3ce600d612d4b5d174"
+    "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters"
+    "link": "https://azure.microsoft.com/updates?id=571509"
+    "published": "2026-12-18 01:34:18"
+    "fetched": "2026-12-18 05:56:43"
+    "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r"
+"last_updated": "2026-12-18 05:56:43 JST"
