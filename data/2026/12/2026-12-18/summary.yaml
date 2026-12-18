@@ -1,14 +1,16 @@
 "date": "2026-12-18"
-"generated_at": "2026-12-18 06:03:46 JST"
+"generated_at": "2026-12-18 22:02:38 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 4
+"article_count": 5
 "sources":
   - "azure_blog"
   - "azure_updates"
+  - "microsoft_security_blog"
 "overview": |
-  この日は 2 ソースから 4 本 (Azure Updates 3 本、Azure ブログ 1 本)。Azure Updates では、Azure Database for PostgreSQL のエラスティッククラスターで変更データキャプチャ (CDC) がパブリックプレビューとなり、分散 PostgreSQL テーブルの挿入・更新・削除をキャプチャしてストリーミングし、下流のシステムが差分を処理できるようになった。GitHub Copilot、Claude Code、Codex、Cursor 向けのエージェントスキルとして、.NET アプリケーションを System.Data.SqlClient から Microsoft.Data.SqlClient に移行したり、古い Microsoft.Data.SqlClient を最新版に上げたりする SqlClient の AI スキルが一般提供となり、ベースラインを作ってリリースノートの変更点を対応付ける。Azure ネットワークセキュリティ境界 (network security perimeter) では、サードパーティのリソース向けにサービスタグを受信アクセスルールとして使える機能が一般提供になった。Azure ブログは、次の AI の時代に規模を出すには専用設計のコンピューティング、ネットワーク、データセンター設計が欠かせないとして、Microsoft と NVIDIA が AI データセンターをどう設計しているかを紹介した (フィードには概要のみ)。
+  この日は 3 ソースから 5 本 (Azure Updates 3 本、Azure ブログ 1 本、Microsoft セキュリティブログ 1 本)。Azure Updates では、Azure Database for PostgreSQL のエラスティッククラスターで変更データキャプチャ (CDC) がパブリックプレビューとなり、分散 PostgreSQL テーブルの挿入・更新・削除をキャプチャしてストリーミングし、下流のシステムが差分を処理できるようになった。GitHub Copilot、Claude Code、Codex、Cursor 向けのエージェントスキルとして、.NET アプリケーションを System.Data.SqlClient から Microsoft.Data.SqlClient に移行したり、古い Microsoft.Data.SqlClient を最新版に上げたりする SqlClient の AI スキルが一般提供となり、ベースラインを作ってリリースノートの変更点を対応付ける。Azure ネットワークセキュリティ境界 (network security perimeter) では、サードパーティのリソース向けにサービスタグを受信アクセスルールとして使える機能が一般提供になった。Azure ブログは、次の AI の時代に規模を出すには専用設計のコンピューティング、ネットワーク、データセンター設計が欠かせないとして、Microsoft と NVIDIA が AI データセンターをどう設計しているかを紹介した (フィードには概要のみ)。 その後、Microsoft セキュリティブログの記事が 1 本遅れて届いた。Microsoft の研究者が Project Hyenas を使い、Linux カーネルの SMB サーバー ksmbd で参照の取り忘れによる use-after-free の脆弱性を特定・検証した経緯を紹介している (フィードには概要のみ)。
 "topics":
   - "データベース: Azure Database for PostgreSQL エラスティッククラスターの CDC がパブリックプレビュー"
   - "開発者ツール: System.Data.SqlClient から Microsoft.Data.SqlClient への移行・更新を行う AI スキル (GitHub Copilot・Claude Code・Codex・Cursor 向け) が一般提供"
   - "ネットワーク: ネットワークセキュリティ境界でサードパーティリソース向けにサービスタグを受信ルールに使える機能が一般提供"
   - "インフラ: Microsoft と NVIDIA による AI データセンターの設計"
+  - "セキュリティ (追加分): Project Hyenas で Linux カーネルの SMB サーバー ksmbd の use-after-free 脆弱性を発見"
