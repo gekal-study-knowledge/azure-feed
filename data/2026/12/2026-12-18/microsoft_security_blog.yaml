@@ -1,0 +1,9 @@
+"entries":
+  "78301c672110fd0deb0ff4ca6b1535de":
+    "id": "78301c672110fd0deb0ff4ca6b1535de"
+    "title": "How Project Hyenas found a missing reference in ksmbd"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    "published": "2026-12-18 06:07:16"
+    "fetched": "2026-12-18 09:02:57"
+    "summary": "<p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">How Project Hyenas found a missing reference in ksmbd</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+"last_updated": "2026-12-18 09:02:57 JST"
