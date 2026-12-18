@@ -1,0 +1,9 @@
+"entries":
+  "f0b8b752d9b53431b7fd48468aba6125":
+    "id": "f0b8b752d9b53431b7fd48468aba6125"
+    "title": "[Launched] Generally Available: Azure Databricks Private network gateway"
+    "link": "https://azure.microsoft.com/updates?id=583590"
+    "published": "2026-12-19 03:22:05"
+    "fetched": "2026-12-19 06:21:53"
+    "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can"
+"last_updated": "2026-12-19 06:21:53 JST"

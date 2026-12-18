@@ -1,0 +1,16 @@
+"entries":
+  "109b9a172b8157db3cb4ae846215e74d":
+    "id": "109b9a172b8157db3cb4ae846215e74d"
+    "title": "Accelerating the transition to stronger cryptography"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    "published": "2026-12-19 02:00:00"
+    "fetched": "2026-12-19 06:21:53"
+    "summary": "<p>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Accelerating the transition to stronger cryptography</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  "c068e95c79320deaf25cbc3ac7247cb7":
+    "id": "c068e95c79320deaf25cbc3ac7247cb7"
+    "title": "MDASH helps teams strengthen cryptography in source code"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+    "published": "2026-12-19 02:00:00"
+    "fetched": "2026-12-19 06:21:53"
+    "summary": "<p>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/\">MDASH helps teams strengthen cryptography in source code</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+"last_updated": "2026-12-19 06:21:53 JST"
