@@ -1,0 +1,12 @@
+"date": "2026-12-22"
+"generated_at": "2026-12-22 22:02:25 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "azure_updates"
+  - "microsoft_security_blog"
+"overview": |
+  この日は 2 ソースから 4 本 (Azure Updates 2 本、Microsoft Security Blog 2 本)。Azure Updates では、SQL Server の vector データ型へのネイティブ対応がクライアントドライバー 2 種で一般提供となった。Node.js 向けの tedious ドライバーは vector パラメーターの送信と vector 列の読み取りにネイティブで対応し、Node.js / TypeScript のライブラリが Azure SQL Database などでベクトル検索を支える基盤になる。mssql-python 1.20.0 は float32 と float16 のベクトル、一括コピー、Arrow を含めて vector 型に対応し、Python アプリケーションが埋め込みを JSON 文字列ではなくネイティブに読み書きできるようになった。Microsoft Security Blog はエージェント型の攻撃フレームワークを扱う 2 本で、ARTEX に続いて CyberStrikeAI を取り上げ、脅威アクターがおなじみの侵入手法をエージェントの速度と規模で実行できるようにするものとして、観測された活動と露出を抑える防御策を分析した。もう 1 本は、Web アプリケーションのペネトレーションテストからインシデントの自動修復まで、Microsoft Perception と Microsoft Defender で ARTEX のようなエージェント型攻撃に対抗する新しい防御機能を紹介した。
+"topics":
+  - "データベース: SQL Server の vector データ型にクライアントドライバーがネイティブ対応 (一般提供) — Node.js の tedious、mssql-python 1.20.0 (float32 / float16、一括コピー、Arrow)"
+  - "セキュリティ: ARTEX に続くエージェント型攻撃フレームワーク CyberStrikeAI の観測活動と防御策、Microsoft Perception と Defender による ARTEX 型攻撃への新しいエージェント型防御 (Web アプリのペネトレーションテストからインシデントの自動修復まで)"
