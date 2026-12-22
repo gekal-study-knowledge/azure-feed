@@ -6,4 +6,11 @@
     "published": "2026-12-22 01:48:41"
     "fetched": "2026-12-22 08:19:44"
     "summary": "<p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/\">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
-"last_updated": "2026-12-22 08:19:44 JST"
+  "4d88ae2af36cf37d9cf0731cbb1f7af2":
+    "id": "4d88ae2af36cf37d9cf0731cbb1f7af2"
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX"
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+    "published": "2026-12-22 11:00:00"
+    "fetched": "2026-12-22 13:35:22"
+    "summary": "<p>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/\">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+"last_updated": "2026-12-22 13:35:22 JST"
