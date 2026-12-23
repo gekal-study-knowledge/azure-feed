@@ -1,0 +1,11 @@
+"date": "2026-12-23"
+"generated_at": "2026-12-23 22:01:55 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 2
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は 1 ソースから 2 本で、いずれも Microsoft Security Blog の記事。1 本目は Node.js の JSON.parse に関する重大な脆弱性 CVE-2026-143945 の解説で、認証されていない攻撃者が Node.js アプリケーションをクラッシュさせることができ、特定の条件下ではコードを実行できるおそれがあるため、影響を受けるアプリの見つけ方、パッチ適用、保護の方法を示している。2 本目は脅威アクター Storm-3429 の分析で、Ivanti 連携に紐づく有効なアプリシークレットを使って Microsoft Entra テナントにサインインし、Microsoft Graph による偵察とメールボックスの検索・アクセスを行っていたことを報告し、調査・封じ込め・復旧の手順を紹介している。
+"topics":
+  - "セキュリティ: Node.js の JSON.parse の重大な脆弱性 CVE-2026-143945 — 未認証でアプリをクラッシュさせ、特定条件下ではコード実行のおそれ。影響を受けるアプリの特定とパッチ適用の方法"
+  - "脅威インテリジェンス: Storm-3429 が Ivanti 連携のアプリシークレットを悪用して Entra テナントにサインインし、Microsoft Graph で偵察・メールボックスを検索 — 調査・封じ込め・復旧の手順"
