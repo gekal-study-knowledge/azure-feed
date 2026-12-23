@@ -1,11 +1,13 @@
 "date": "2026-12-23"
-"generated_at": "2026-12-23 22:01:55 JST"
+"generated_at": "2026-12-24 06:01:57 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 2
+"article_count": 3
 "sources":
+  - "azure_infrastructure_blog"
   - "microsoft_security_blog"
 "overview": |
-  この日は 1 ソースから 2 本で、いずれも Microsoft Security Blog の記事。1 本目は Node.js の JSON.parse に関する重大な脆弱性 CVE-2026-143945 の解説で、認証されていない攻撃者が Node.js アプリケーションをクラッシュさせることができ、特定の条件下ではコードを実行できるおそれがあるため、影響を受けるアプリの見つけ方、パッチ適用、保護の方法を示している。2 本目は脅威アクター Storm-3429 の分析で、Ivanti 連携に紐づく有効なアプリシークレットを使って Microsoft Entra テナントにサインインし、Microsoft Graph による偵察とメールボックスの検索・アクセスを行っていたことを報告し、調査・封じ込め・復旧の手順を紹介している。
+  この日は 2 ソースから 3 本 (Microsoft Security Blog 2 本、Azure Infrastructure Blog 1 本)。Microsoft Security Blog の1 本目は Node.js の JSON.parse に関する重大な脆弱性 CVE-2026-143945 の解説で、認証されていない攻撃者が Node.js アプリケーションをクラッシュさせることができ、特定の条件下ではコードを実行できるおそれがあるため、影響を受けるアプリの見つけ方、パッチ適用、保護の方法を示している。2 本目は脅威アクター Storm-3429 の分析で、Ivanti 連携に紐づく有効なアプリシークレットを使って Microsoft Entra テナントにサインインし、Microsoft Graph による偵察とメールボックスの検索・アクセスを行っていたことを報告し、調査・封じ込め・復旧の手順を紹介している。 その後、Azure Infrastructure Blog に、アプリケーションの Azure へのオンボーディングを大規模に進めるパターンの記事が追加された。ランディングゾーンが整っていても、新しいアプリごとにサブスクリプション、ハブにピアリングしたスポークネットワーク、Key Vault、状態ストレージ、ビルドエージェント、ロール割り当て、リポジトリ、パイプラインを手作業でそろえるとチケットが数週間連鎖するため、プラットフォームチームが中央リポジトリ (alz-bootstrap) の app_repositories.json に 1 エントリーを足すプルリクエスト 1 本にまとめる。検証ワークフローが JSON を確認してドライランを PR コメントに投稿し、マージが承認となって GitHub Actions がブートストラップを実行する。ブートストラップは Terraform ではなく gh と git のスクリプトで、ランディングゾーン用 (<app>-lz) とワークロード用の 2 つのプライベートリポジトリを作成し、テスト済みの Terraform パターン (infra、aks-sql、vm-workload など) を初回コミットとして投入、Entra ID グループに紐づけた GitHub チーム、CODEOWNERS、np / prod 環境と必須レビュアー、OIDC で使うマネージド ID のクライアント ID などの変数 (シークレットはリポジトリに置かない)、main へのルールセット (PR 必須、コードオーナー承認、terraform-plan のステータスチェック、強制プッシュ・削除禁止) を設定する。各手順は現状を確認してから作成するため再実行しても安全で、all モードでの再適用はドリフトの修正にもなる。
 "topics":
   - "セキュリティ: Node.js の JSON.parse の重大な脆弱性 CVE-2026-143945 — 未認証でアプリをクラッシュさせ、特定条件下ではコード実行のおそれ。影響を受けるアプリの特定とパッチ適用の方法"
   - "脅威インテリジェンス: Storm-3429 が Ivanti 連携のアプリシークレットを悪用して Entra テナントにサインインし、Microsoft Graph で偵察・メールボックスを検索 — 調査・封じ込め・復旧の手順"
+  - "プラットフォーム運用: alz-bootstrap の JSON 1 エントリーと PR 1 本で、アプリごとの LZ / ワークロード用リポジトリ・Terraform パターン・Entra ID 連携の権限・環境・ルールセットを GitHub Actions と gh スクリプトで自動作成 (再実行安全、ドリフト修正)"
