@@ -1,10 +1,13 @@
 "date": "2026-12-24"
-"generated_at": "2026-12-24 22:02:23 JST"
+"generated_at": "2026-12-25 06:00:46 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 2
 "sources":
+  - "apps_on_azure_blog"
   - "microsoft_security_blog"
 "overview": |
-  この日は 1 ソースから 1 本 (Microsoft Security Blog)。「Behind the prompts: What agentic attackers’ own conversations reveal」は、AI を使った攻撃は安くなっている一方で必ずしも計画どおりには進んでおらず、回収された攻撃者と AI エージェントの会話から攻撃の舞台裏で何が起きているかを明らかにする記事。フィードには冒頭の抜粋しかなく、詳細は記事本文を参照。
+  この日は 2 ソースから 2 本 (Apps on Azure Blog 1 本、Microsoft Security Blog 1 本)。Apps on Azure Blog では、Azure SRE Agent のモデル推論の選択肢拡大を発表。サポート対象の欧州リージョンで Anthropic (EU data zone) を選ぶと、プロンプトと調査コンテキストを Anthropic の EU データゾーン内で処理し、Microsoft の EU Data Boundary に沿う。ポータルでは作成時または既存エージェントの Settings で切り替えられるが、API で作成する場合は明示的に有効化しないとグローバル処理になる。EU データゾーン利用時のトークン課金は標準より 10% 高く、常時稼働分の料金は変わらない。あわせて OpenAI Direct に対応し、Azure OpenAI に加えて OpenAI 運用基盤で GPT モデルを実行できる。欧州リージョンでは OpenAI の欧州エンドポイント経由で EU/EFTA 内で処理され (UK South / UK West からのリクエストも EU/EFTA で処理し、英国内では処理しない)、その他のリージョンではグローバルエンドポイントを使う。同じ GPT モデルなら OpenAI Direct と Azure OpenAI の Azure Agent Unit (AAU) 単価は同一。新規エージェントの既定は East Asia が Azure OpenAI、欧州以外のその他のリージョンはグローバル処理の Anthropic で、既存エージェントの設定は変更しない限り維持される。Microsoft Security Blog の「Behind the prompts: What agentic attackers’ own conversations reveal」は、AI を使った攻撃は安くなっている一方で必ずしも計画どおりには進んでおらず、回収された攻撃者と AI エージェントの会話から攻撃の舞台裏で何が起きているかを明らかにする記事。フィードには冒頭の抜粋しかなく、詳細は記事本文を参照。
 "topics":
+  - "AI / SRE: Azure SRE Agent が Anthropic の EU データゾーン推論に対応 (EU Data Boundary 準拠、トークン課金は標準比 +10%、API 作成時は明示的な有効化が必要) (Apps on Azure Blog)"
+  - "AI / SRE: Azure SRE Agent が OpenAI Direct に対応し、OpenAI 運用基盤で GPT を実行可能に。欧州は EU/EFTA 内処理、AAU 単価は Azure OpenAI と同一 (Apps on Azure Blog)"
   - "セキュリティ: 回収された攻撃者と AI エージェントの会話から見たエージェント型攻撃の実態 (Microsoft Security Blog)"
