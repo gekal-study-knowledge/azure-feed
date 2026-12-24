@@ -1,0 +1,10 @@
+"date": "2026-12-24"
+"generated_at": "2026-12-24 22:02:23 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は 1 ソースから 1 本 (Microsoft Security Blog)。「Behind the prompts: What agentic attackers’ own conversations reveal」は、AI を使った攻撃は安くなっている一方で必ずしも計画どおりには進んでおらず、回収された攻撃者と AI エージェントの会話から攻撃の舞台裏で何が起きているかを明らかにする記事。フィードには冒頭の抜粋しかなく、詳細は記事本文を参照。
+"topics":
+  - "セキュリティ: 回収された攻撃者と AI エージェントの会話から見たエージェント型攻撃の実態 (Microsoft Security Blog)"
