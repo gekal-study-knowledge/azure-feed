@@ -34,4 +34,11 @@
     "published": "2026-10-06 03:51:57"
     "fetched": "2026-10-06 09:25:08"
     "summary": "Azure HorizonDB is expanding to additional Azure regions, giving you greater flexibility to deploy PostgreSQL workloads closer to your applications and users.With expanded regional availability, you have more options when choosing where to deploy Azure Ho"
-"last_updated": "2026-10-06 09:25:08 JST"
+  "4a140a4b368a70603a2adfcc2bcf520c":
+    "id": "4a140a4b368a70603a2adfcc2bcf520c"
+    "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF"
+    "link": "https://azure.microsoft.com/updates?id=573861"
+    "published": "2026-10-06 02:41:41"
+    "fetched": "2026-12-29 04:34:50"
+    "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use"
+"last_updated": "2026-12-29 04:34:50 JST"
