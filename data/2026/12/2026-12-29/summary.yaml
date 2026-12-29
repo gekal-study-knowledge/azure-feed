@@ -1,10 +1,14 @@
 "date": "2026-12-29"
-"generated_at": "2026-12-29 06:01:22 JST"
+"generated_at": "2026-12-30 06:01:05 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 4
 "sources":
+  - "azure_infrastructure_blog"
   - "azure_updates"
 "overview": |
-  この日は 1 件で、Azure SQL Database Hyperscale への移行支援がテーマでした。SQL Server Management Studio (SSMS) に Azure SQL Database Hyperscale へのワンクリックアップグレード機能がパブリックプレビューとして加わりました。SSMS から直接、データベースが Hyperscale に移行できる状態かを評価するところから移行までを一連の流れで行え、SQL Server データベースを Azure へモダナイズする経路が SSMS に統合されます。
+  この日は 2 つの情報源から 4 件ですが、Azure Infrastructure Blog の 3 件は同じ記事が重複して掲載されたもので、実質は 2 本でした。Azure Updates では、SQL Server Management Studio (SSMS) に Azure SQL Database Hyperscale へのワンクリックアップグレード機能がパブリックプレビューとして加わりました。SSMS から直接、データベースが Hyperscale に移行できる状態かを評価するところから移行までを一連の流れで行え、SQL Server データベースを Azure へモダナイズする経路が SSMS に統合されます。Azure Infrastructure Blog は、パートナーの AI のアイデアを顧客が実際に使う提供物にするまでの道筋を解説しました。実ユーザーでの検証、元の開発者がいなくても他チームが販売・導入できるパッケージ化、初期導入の担当、顧客が信頼できる成果測定といった地道な作業が必要だとし、各段階に終了条件を設けた 5 段階のモデルを示しています。また、エージェントはモデルではなく業務の文脈に根ざすべきだとして、Ignite で発表された Microsoft IQ (Work IQ、Fabric IQ、Foundry IQ、Web IQ) に触れ、Fabric IQ が Microsoft Copilot Chat と Cowork で利用可能になり Power BI のガバナンスされたデータに基づく回答ができる点を例に挙げました。あわせて、Azure Migrate による移行や Microsoft Fabric へのデータ集約など、アプリケーションとインフラのモダナイズを AI と並行して進めることを勧めています。
 "topics":
   - "データベース: SSMS から Azure SQL Database Hyperscale へのワンクリックアップグレードがパブリックプレビュー (準備状況の評価から移行まで一貫)"
+  - "AI/パートナー: パートナーの AI パイロットを本番の提供物にする 5 段階モデル (各段階に終了条件、検証・パッケージ化・初期導入・成果測定)"
+  - "AI/データ: Microsoft IQ (Work IQ・Fabric IQ・Foundry IQ・Web IQ) で業務文脈に根ざしたエージェント設計、Fabric IQ は Copilot Chat と Cowork で利用可能"
+  - "モダナイズ: Azure Migrate や Microsoft Fabric を使ったアプリ・インフラのモダナイズを AI と並行して進める"
