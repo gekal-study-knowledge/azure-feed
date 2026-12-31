@@ -1,0 +1,10 @@
+"date": "2026-12-31"
+"generated_at": "2026-12-31 22:01:13 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は 1 ソースから 1 本で、Microsoft Security Blog の記事のみでした。12 月 11 日の顧客向けガイダンスと 12 月 21 日に発表したエージェント型の防御機能を踏まえ、Microsoft Threat Intelligence が前週に報告した AI を活用した新たな攻撃に対して、Microsoft Perception と Microsoft Defender をどう適用して防御を強化するかを解説しています。
+"topics":
+  - "セキュリティ: Microsoft Threat Intelligence が前週報告した AI を活用した攻撃への対策として、Microsoft Perception と Microsoft Defender の適用方法を解説 (12 月 11 日のガイダンス、12 月 21 日のエージェント型防御の続編)"
