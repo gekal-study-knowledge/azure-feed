@@ -1,0 +1,10 @@
+"date": "2027-01-01"
+"generated_at": "2027-01-01 22:01:25 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "microsoft_security_blog"
+"overview": |
+  この日は Microsoft Security Blog から 1 本のみでした。AI によって攻撃のコストが下がっているという問題意識のもと、MDASH で使える MAI Cyber 2 Flash が、防御側による脆弱性の特定やペネトレーションテストの範囲拡大を支援し、モデルのコストも最適化することで、エージェント型サイバーセキュリティの経済性を変えるという内容を紹介しています。
+"topics":
+  - "セキュリティ: MDASH の MAI Cyber 2 Flash で脆弱性の特定とペネトレーションテストの拡大を支援し、モデルコストを最適化 — AI で下がる攻撃コストに対抗するエージェント型サイバーセキュリティ"
